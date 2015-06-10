@@ -2,4 +2,5 @@ Welcome to the FriendlyDolphin wiki!
 
 ## Historias de usuario
 
-* [[Consulta de información climática]]
+- [[US1-Reporte de información climática actual]]
+- [[US2-Historial de información climática]]
