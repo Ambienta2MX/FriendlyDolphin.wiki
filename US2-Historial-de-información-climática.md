@@ -5,3 +5,4 @@
 _Criterios de aceptación:_
 * Fecha de inicio
 * Fecha final
+* Debe mostrar los registros existentes de las variables climáticas en el período seleccionado.
