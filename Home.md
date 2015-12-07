@@ -4,3 +4,5 @@ Welcome to the FriendlyDolphin wiki!
 
 - [[US1-Reporte de información climática actual]]
 - [[US2-Historial de información climática]]
+
+## Configuración de la aplicación  
