@@ -1,0 +1,5 @@
+## Configuración para desplegar la aplicación en diferentes ambientes.
+
+Crear el archivo **config.js** en el directorio $HOME/.ambienta2mx, ejemplo: /Users/egjimenezg/.ambienta2mx/config.js.  
+
+### Estructura del archivo config.js  
