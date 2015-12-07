@@ -6,3 +6,5 @@ Welcome to the FriendlyDolphin wiki!
 - [[US2-Historial de información climática]]
 
 ## Configuración de la aplicación  
+
+* [[Configuración JavaScript]]  
