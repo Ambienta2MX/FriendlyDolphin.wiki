@@ -8,12 +8,12 @@ Crear el archivo **config.js** en el directorio $HOME/.ambienta2mx, ejemplo: /Us
 ```javascript
 var Config = {
   /* @if ENVIRONMENT=='dev' */
-  smartOwlUrl:'',
+  smartOwlUrl:'place development urls here',
   fastEagleUrl:'',
   hardAntUrl:''
   /* @endif */
   /* @if ENVIRONMENT=='prod' */
-  smartOwlUrl:'',
+  smartOwlUrl:'place production urls here',
   fastEagleUrl:'',
   hardAntUrl:''
   /* @endif */ 
