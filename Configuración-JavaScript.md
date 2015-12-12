@@ -10,14 +10,12 @@ var Config = {
   /* @if ENVIRONMENT=='dev' */
   smartOwlUrl:'place development urls here',
   fastEagleUrl:'',
-  hardAntWeather:'',
-  hardAntPollution:''
+  hardAntUrl:''
   /* @endif */
   /* @if ENVIRONMENT=='prod' */
   smartOwlUrl:'place production urls here',
   fastEagleUrl:'',
-  hardAntWeather:'',
-  hardAntPollution:''
+  hardAntUrl:''
   /* @endif */ 
 };
 
